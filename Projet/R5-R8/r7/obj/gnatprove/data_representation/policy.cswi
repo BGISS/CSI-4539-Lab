@@ -1,0 +1,8 @@
+              
+-c
+-x
+ada
+-gnatA
+-S
+-gnatR2js
+-gnatws

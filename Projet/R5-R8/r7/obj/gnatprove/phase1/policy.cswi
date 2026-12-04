@@ -1,0 +1,7 @@
+20261129170037
+-c
+-x
+ada
+-gnatA
+-gnatc
+-gnates=/home/seed/Lab4-5/Labsetup/r7/obj/gnatprove/691ca296.tmp

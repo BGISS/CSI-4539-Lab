@@ -1,0 +1,83 @@
+V "GNAT Lib v14"
+A -x
+A ada
+A -gnatA
+A -gnatc
+P GP
+
+RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U policy%b		policy.adb		ef262f75 OO PK
+
+U policy%s		policy.ads		9f80ac1c OO PK
+
+D policy.ads		20261129165300 9f80ac1c policy%s
+D policy.adb		20261129165628 70a68369 policy%b
+D system.ads		20240507065137 14286b0f system%s
+G a Z
+X 1 policy.ads
+3K9*Policy 66l5 66e11 2|2b14 12l5 12t11
+6E9*Zone 6e27 22r20 23r20
+6n18*Ext{6E9} 36r20 42r46
+6n23*Int{6E9} 36r46 42r20
+9E9*Protocol 9e68 25r20
+9n22*Proto_TCP{9E9} 37r26
+9n33*Proto_UDP{9E9}
+9n44*Proto_ICMP{9E9}
+9n56*Proto_Other{9E9}
+12E9*Conn_State 12e64 27r20
+12n24*New_Conn{12E9} 38r26 43r26
+12n34*Established{12E9} 32r17
+12n47*Related{12E9} 32r47
+12n56*Invalid{12E9} 2|6r23
+15I9*Port_Type<integer> 26r20
+18E9*Decision 18e34 58r41 2|3r41
+18n22*Allow{18E9} 64r30 2|5r39 7r58 8r54
+18n29*Deny{18E9} 62r64 2|6r44 9r33
+21R9*Request 28e14 31r32 35r43 41r41 46r39 58r25 2|3r25
+22e7*Src_Zone{6E9} 36r9 42r9
+23e7*Dst_Zone{6E9} 36r35 42r35
+24b7*Dst_Is_Srv{boolean} 36r61
+25e7*Proto{9E9} 37r18
+26i7*Dst_Port{15I9} 37r47
+27e7*State{12E9} 32r9 32r39 38r18 43r18 2|6r15
+31V13*Allows_Return{boolean} 31>28 47s7 2|5s10
+31r28 R{21R9} 32r7 32r37
+35V13*Allows_Published_Service{boolean} 35>39 48s15 2|7s13
+35r39 R{21R9} 36r7 36r33 36r59 37r16 37r45 38r16
+41V13*Allows_Internal_Egress{boolean} 41>37 49s15 2|8s13
+41r37 R{21R9} 42r7 42r33 43r16
+46V13*Is_Allowed_By_Policy{boolean} 46>35 62s18 64s41
+46r35 R{21R9} 47r22 48r41 49r39
+58V13*Decide{18E9} 58>21 62r48 64r14 2|3b13 11l8 11t14
+58r21 R{21R9} 62r40 64r63 2|3b21 5r24 6r13 7r38 8r36
+
+QQ SPARKVERSION 0.0w
+GG EK_DIRECT_CALLS policy__allows_return 0
+GG EK_PROOF_DEPENDENCIES policy__allows_return 0
+GG EK_GLOBALS policy__allows_return local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 policy proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS policy__allows_published_service 0
+GG EK_PROOF_DEPENDENCIES policy__allows_published_service 0
+GG EK_GLOBALS policy__allows_published_service local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 policy proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS policy__allows_internal_egress 0
+GG EK_PROOF_DEPENDENCIES policy__allows_internal_egress 0
+GG EK_GLOBALS policy__allows_internal_egress local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 policy proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS policy__is_allowed_by_policy 3 policy__allows_return policy__allows_published_service policy__allows_internal_egress
+GG EK_PROOF_DEPENDENCIES policy__is_allowed_by_policy 0
+GG EK_GLOBALS policy__is_allowed_by_policy local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 policy proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS policy__decide 4 policy__allows_return policy__allows_published_service policy__allows_internal_egress policy__is_allowed_by_policy
+GG EK_PROOF_DEPENDENCIES policy__decide 0
+GG EK_GLOBALS policy__decide local FALSE E_FUNCTION FALSE ORIGIN_FLOW 1 policy proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 TRUE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS policy 0
+GG EK_PROOF_DEPENDENCIES policy 0
+GG EK_GLOBALS policy local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_FLOW_SCOPE policy__decide FALSE FALSE FALSE FALSE TRUE policy VISIBLE_PART
+GG EK_FLOW_SCOPE policy__allows_return FALSE FALSE FALSE FALSE TRUE policy VISIBLE_PART
+GG EK_FLOW_SCOPE policy__allows_internal_egress FALSE FALSE FALSE FALSE TRUE policy VISIBLE_PART
+GG EK_FLOW_SCOPE policy__allows_published_service FALSE FALSE FALSE FALSE TRUE policy VISIBLE_PART
+GG EK_FLOW_SCOPE policy__is_allowed_by_policy FALSE FALSE FALSE FALSE TRUE policy VISIBLE_PART
+GG EK_FLOW_SCOPE policy TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_END_MARKER

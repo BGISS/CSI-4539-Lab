@@ -1,0 +1,7 @@
+[01m[Kpolicy.ads:31:13: [m[K[01;36m[Kinfo: [m[Kimplicit aspect Always_Terminates on "Allows_Return" has been proved, subprogram will terminate
+[01m[Kpolicy.ads:35:13: [m[K[01;36m[Kinfo: [m[Kimplicit aspect Always_Terminates on "Allows_Published_Service" has been proved, subprogram will terminate
+[01m[Kpolicy.ads:41:13: [m[K[01;36m[Kinfo: [m[Kimplicit aspect Always_Terminates on "Allows_Internal_Egress" has been proved, subprogram will terminate
+[01m[Kpolicy.ads:46:13: [m[K[01;36m[Kinfo: [m[Kimplicit aspect Always_Terminates on "Is_Allowed_By_Policy" has been proved, subprogram will terminate
+[01m[Kpolicy.ads:58:13: [m[K[01;36m[Kinfo: [m[Kimplicit aspect Always_Terminates on "Decide" has been proved, subprogram will terminate
+[01m[Kpolicy.ads:60:08: [m[K[01;36m[Kinfo: [m[Kdata dependencies proved
+[01m[Kpolicy.ads:62:10: [m[K[01;36m[Kinfo: [m[Kpostcondition proved

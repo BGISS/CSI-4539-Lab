@@ -1,0 +1,87 @@
+[
+{
+  "name": "Policy.Zone",
+  "location": "policy.ads:6:9",
+  "Object_Size": 8,
+  "Value_Size": 1,
+  "Alignment": 1
+}
+,
+{
+  "name": "Policy.Protocol",
+  "location": "policy.ads:9:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Policy.Conn_State",
+  "location": "policy.ads:12:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Policy.Port_Type",
+  "location": "policy.ads:15:9",
+  "Object_Size": 32,
+  "Value_Size": 16,
+  "Alignment": 4
+}
+,
+{
+  "name": "Policy.Decision",
+  "location": "policy.ads:18:9",
+  "Object_Size": 8,
+  "Value_Size": 1,
+  "Alignment": 1
+}
+,
+{
+  "name": "Policy.Request",
+  "location": "policy.ads:21:9",
+  "Object_Size": 96,
+  "Value_Size": 72,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Src_Zone",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Dst_Zone",
+      "Position": 1,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Dst_Is_Srv",
+      "Position": 2,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Proto",
+      "Position": 3,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Dst_Port",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "State",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 8
+    }
+  ]
+}
+]

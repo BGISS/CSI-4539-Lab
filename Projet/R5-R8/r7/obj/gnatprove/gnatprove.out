@@ -1,0 +1,30 @@
+Summary of SPARK analysis
+=========================
+
+--------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total       Flow                      Provers   Justified   Unproved
+--------------------------------------------------------------------------------------------------
+Data Dependencies                 1          1                            .           .          .
+Flow Dependencies                 .          .                            .           .          .
+Initialization                    .          .                            .           .          .
+Non-Aliasing                      .          .                            .           .          .
+Run-time Checks                   .          .                            .           .          .
+Assertions                        .          .                            .           .          .
+Functional Contracts              1          .    1 (CVC5 50%, Trivial 50%)           .          .
+LSP Verification                  .          .                            .           .          .
+Termination                       5          5                            .           .          .
+Concurrency                       .          .                            .           .          .
+--------------------------------------------------------------------------------------------------
+Total                             7    6 (86%)                      1 (14%)           .          .
+
+
+max steps used for successful proof: 2
+
+Analyzed 1 unit
+in unit policy, 6 subprograms and packages out of 6 analyzed
+  Policy at policy.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Policy.Allows_Internal_Egress at policy.ads:41 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Policy.Allows_Published_Service at policy.ads:35 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Policy.Allows_Return at policy.ads:31 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Policy.Decide at policy.ads:58 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Policy.Is_Allowed_By_Policy at policy.ads:46 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
