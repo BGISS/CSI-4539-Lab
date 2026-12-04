@@ -1,0 +1,7 @@
+reading from file /volumes/r1_subnet.pcap, link-type EN10MB (Ethernet)
+00:59:42.151002 IP 10.9.0.5 > 192.168.60.5: ICMP echo request, id 32, seq 1, length 64
+00:59:42.151365 IP 192.168.60.5 > 10.9.0.5: ICMP echo reply, id 32, seq 1, length 64
+00:59:43.157821 IP 10.9.0.5 > 192.168.60.5: ICMP echo request, id 32, seq 2, length 64
+00:59:43.158705 IP 192.168.60.5 > 10.9.0.5: ICMP echo reply, id 32, seq 2, length 64
+00:59:44.159194 IP 10.9.0.5 > 192.168.60.5: ICMP echo request, id 32, seq 3, length 64
+00:59:44.159384 IP 192.168.60.5 > 10.9.0.5: ICMP echo reply, id 32, seq 3, length 64

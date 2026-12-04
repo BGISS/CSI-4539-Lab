@@ -1,0 +1,11 @@
+reading from file /volumes/r1_host.pcap, link-type EN10MB (Ethernet)
+00:58:12.898626 IP 10.9.0.5 > 192.168.60.6: ICMP echo request, id 30, seq 1, length 64
+00:58:12.898989 IP 192.168.60.6 > 10.9.0.5: ICMP echo reply, id 30, seq 1, length 64
+00:58:13.904727 IP 10.9.0.5 > 192.168.60.6: ICMP echo request, id 30, seq 2, length 64
+00:58:13.905011 IP 192.168.60.6 > 10.9.0.5: ICMP echo reply, id 30, seq 2, length 64
+00:58:14.912344 IP 10.9.0.5 > 192.168.60.6: ICMP echo request, id 30, seq 3, length 64
+00:58:14.913034 IP 192.168.60.6 > 10.9.0.5: ICMP echo reply, id 30, seq 3, length 64
+00:58:18.027642 ARP, Request who-has 192.168.60.11 tell 192.168.60.6, length 28
+00:58:18.027921 ARP, Request who-has 192.168.60.6 tell 192.168.60.11, length 28
+00:58:18.029029 ARP, Reply 192.168.60.11 is-at 02:42:c0:a8:3c:0b, length 28
+00:58:18.029076 ARP, Reply 192.168.60.6 is-at 02:42:c0:a8:3c:06, length 28
