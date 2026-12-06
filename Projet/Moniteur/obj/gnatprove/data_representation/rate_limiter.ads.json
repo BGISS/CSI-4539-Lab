@@ -1,0 +1,46 @@
+[
+{
+  "name": "Rate_Limiter.Client_Id",
+  "location": "rate_limiter.ads:8:12",
+  "Object_Size": 32,
+  "Value_Size": 5,
+  "Alignment": 4
+}
+,
+{
+  "name": "Rate_Limiter.Count_T",
+  "location": "rate_limiter.ads:12:12",
+  "Object_Size": 32,
+  "Value_Size": 4,
+  "Alignment": 4
+}
+,
+{
+  "name": "Rate_Limiter.Client_State",
+  "location": "rate_limiter.ads:14:9",
+  "Size": 64,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Window_Tick",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Count",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Rate_Limiter.Limiter_Array",
+  "location": "rate_limiter.ads:19:9",
+  "Size": 1024,
+  "Alignment": 4,
+  "Component_Size": 64
+}
+]

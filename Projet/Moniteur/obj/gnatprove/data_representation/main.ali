@@ -1,0 +1,133 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnatA
+A -gnatR2js
+A -gnatws
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RR NO_ALLOCATORS
+RV NO_ENUMERATION_MAPS
+RV NO_IO
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U main%b		main.adb		5f931bd4 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W audit_log%s		audit_log.adb		audit_log.ali
+W monitor_policy%s	monitor_policy.adb	monitor_policy.ali
+W rate_limiter%s	rate_limiter.adb	rate_limiter.ali
+W stack_spark%s		stack_spark.adb		stack_spark.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+
+D ada.ads		20240507065137 76789da1 ada%s
+D a-except.ads		20240507065137 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20240507065137 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240507065137 119b8fb3 ada.streams%s
+D a-string.ads		20240507065137 90ac6797 ada.strings%s
+D a-sttebu.ads		20240507065137 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240507065137 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240507065137 9eaa38c6 ada.tags%s
+D a-textio.ads		20240507065137 34ef47de ada.text_io%s
+D a-unccon.ads		20240507065137 0e9b276f ada.unchecked_conversion%s
+D audit_log.ads		20261206050737 5923513d audit_log%s
+D interfac.ads		20240507065137 9111f9c1 interfaces%s
+D i-cstrea.ads		20240507065137 ffd01b9d interfaces.c_streams%s
+D main.adb		20261206051322 e056efea main%b
+D monitor_policy.ads	20261206050632 0c7bf399 monitor_policy%s
+D rate_limiter.ads	20261206053313 9f1f3b95 rate_limiter%s
+D stack_spark.ads	20261206050136 416d2ad1 stack_spark%s
+D system.ads		20240507065137 14286b0f system%s
+D s-conca2.ads		20240507065137 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20240507065137 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20240507065137 33f85f3e system.concat_4%s
+D s-crtl.ads		20240507065137 beb39b9e system.crtl%s
+D s-exctab.ads		20240507065137 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240507065137 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20240507065137 5e131ce0 system.image_i%s
+D s-imgint.ads		20240507065137 67e4edfb system.img_int%s
+D s-parame.ads		20240507065137 3597fc11 system.parameters%s
+D s-putima.ads		20240507065137 17291fe4 system.put_images%s
+D s-secsta.ads		20240507065137 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240507065137 df77073e system.soft_links%s
+D s-stache.ads		20240507065137 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240507065137 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240507065137 ccded4e8 system.storage_elements%s
+D s-traent.ads		20240507065137 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240507065137 fa2a7f59 system.unsigned_types%s
+D s-valspe.ads		20240507065137 b0fcd073 system.val_spec%s
+D s-vaispe.ads		20240507065137 8280550e system.value_i_spec%s
+D s-vauspe.ads		20240507065137 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20240507065137 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20240507065137 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20240507065137 d9032363 system.wch_con%s
+D /home/seed/Desktop/Projet/Moniteur/restrictions.adc  20261206052148 00000000
+G a e
+G c Z b b [main standard 9 11 none]
+G r s safe_buffer [main standard 9 11 none] [safe_bufferIP stack_spark 17 9 none]
+G r s log_state [main standard 9 11 none] [log_stateIP audit_log 16 9 none]
+G r c none [main standard 9 11 none] [bof stack_spark 31 14 none]
+G r c none [main standard 9 11 none] [record_decision audit_log 23 14 none]
+G r c none [main standard 9 11 none] [check_and_update rate_limiter 21 14 none]
+G r c none [main standard 9 11 none] [decide monitor_policy 33 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 14|3r6 3r23
+X 9 a-textio.ads
+58K13*Text_IO 785e16 14|3w10 3r27
+565U14*Put_Line 14|25s10 33s10 41s7 52s4 53s4
+X 11 audit_log.ads
+4K9*Audit_Log 36e14 14|6w6 6r27
+16R9*Log_State 21e14 14|13r15
+19i7*Count{integer} 14|52r68
+20b7*Overflowed{boolean} 14|53r60
+23U14*Record_Decision 14|26s10 34s10 44s7
+X 14 main.adb
+9U11*Main 9b11 54l5 54t9
+10r4 Buffer{17|17R9} 23m18
+11b4 Accepted{boolean} 23m26 24r14
+13r4 Log{11|16R9} 26m27 26r27 34m27 34r27 44m24 44r24 52r64 53r56
+14a4 Limiter{16|19A9} 31m25 31r25
+16b4 Allowed_Rate{boolean} 31m48 32r14
+18U14 Try 18b14 18>19 18>34 18>44 18>64 18>84 45l8 45t11 48s4 49s4 50s4
+18a19 Text{string} 23r12 25r66 41r38
+18e34 R{15|6E9} 39r30
+18e44 Cmd{15|12E9} 26r32 34r32 39r40 44r29
+18i64 Client{16|8I12} 31r34 33r81
+18i84 Tick{natural} 31r42
+19r7 Req{15|16R9} 39m7 40r22
+20e7 V{15|14E9} 40m7 41r71 44r34
+X 15 monitor_policy.ads
+3K9*Monitor_Policy 14|5w6 5r27 15|41e19
+6E9*Role 14|18r38 15|6e41
+6n18*Admin{6E9} 14|50r24
+6n35*Guest{6E9} 14|48r24 49r24
+12E9*Command_Kind 14|18r50 15|12e80
+12n26*View_Status{12E9} 14|48r31
+12n62*Shutdown{12E9} 14|49r31 50r31
+14E9*Decision 14|20r13 41r55 15|14e34
+14n29*Deny{14E9} 14|26r37 34r37
+16R9*Request 14|19r13 15|19e14
+17e7*Client_Role{6E9} 14|39m15
+18e7*Cmd{12E9} 14|39m33
+33V13*Decide{14E9} 14|40s14
+X 16 rate_limiter.ads
+3K9*Rate_Limiter 14|7w6 7r27 16|30e17
+8I12*Client_Id{positive} 14|18r73 33r64
+12I12*Count_T{natural}
+15i7*Window_Tick{natural} 14|14m44
+16i7*Count{12I12} 14|14m62
+19A9*Limiter_Array(14R9)<integer> 14|14r15
+21U14*Check_And_Update 14|31s7
+X 17 stack_spark.ads
+3K9*Stack_SPARK 14|4w6 4r27 17|47e16
+17R9*Safe_Buffer 14|10r15 17|20e14
+31U14*Bof 14|23s7
+

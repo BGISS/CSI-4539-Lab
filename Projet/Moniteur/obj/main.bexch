@@ -1,0 +1,26 @@
+[GENERATED OBJECT FILE]
+b__main.o
+[PROJECT FILES]
+/home/seed/Desktop/Projet/Moniteur/monitor.gpr
+20261206052052
+[BOUND OBJECT FILES]
+/home/seed/Desktop/Projet/Moniteur/obj/monitor_policy.o
+/home/seed/Desktop/Projet/Moniteur/obj/audit_log.o
+/home/seed/Desktop/Projet/Moniteur/obj/rate_limiter.o
+/home/seed/Desktop/Projet/Moniteur/obj/stack_spark.o
+/home/seed/Desktop/Projet/Moniteur/obj/main.o
+[GENERATED SOURCE FILES]
+b__main.ads
+b__main.adb
+b__main.ali
+[RESULTING OPTIONS]
+-L/home/seed/Desktop/Projet/Moniteur/obj/
+-L/home/seed/Desktop/Projet/Moniteur/obj/
+-L/usr/lib/gcc/x86_64-linux-gnu/9/adalib/
+-shared
+-shared-libgcc
+-lgnat-9
+-ldl
+[RUN PATH OPTION]
+/usr/lib/gcc/x86_64-linux-gnu/9/adalib/
+/usr/lib

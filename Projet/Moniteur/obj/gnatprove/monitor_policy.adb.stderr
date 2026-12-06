@@ -1,0 +1,5 @@
+monitor_policy.ads:22:13: info: implicit aspect Always_Terminates on "Role_Allows" has been proved, subprogram will terminate
+monitor_policy.ads:30:13: info: implicit aspect Always_Terminates on "Is_Allowed_By_Policy" has been proved, subprogram will terminate
+monitor_policy.ads:33:13: info: implicit aspect Always_Terminates on "Decide" has been proved, subprogram will terminate
+monitor_policy.ads:35:08: info: data dependencies proved
+monitor_policy.ads:37:10: info: postcondition proved

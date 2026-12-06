@@ -1,0 +1,4 @@
+rate_limiter.adb:20:51: info: range check proved
+rate_limiter.ads:25:07: info: initialization of "Allowed" proved
+rate_limiter.ads:27:08: info: data dependencies proved
+rate_limiter.ads:28:18: info: postcondition proved

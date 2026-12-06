@@ -1,0 +1,42 @@
+Summary of SPARK analysis
+=========================
+
+---------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total        Flow                      Provers   Justified   Unproved
+---------------------------------------------------------------------------------------------------
+Data Dependencies                 4           4                            .           .          .
+Flow Dependencies                 1           1                            .           .          .
+Initialization                    3           3                            .           .          .
+Non-Aliasing                      .           .                            .           .          .
+Run-time Checks                  17           .                    17 (CVC5)           .          .
+Assertions                        4           .                     4 (CVC5)           .          .
+Functional Contracts              4           .    4 (CVC5 75%, Trivial 25%)           .          .
+LSP Verification                  .           .                            .           .          .
+Termination                       6           6                            .           .          .
+Concurrency                       .           .                            .           .          .
+---------------------------------------------------------------------------------------------------
+Total                            39    14 (36%)                     25 (64%)           .          .
+
+
+max steps used for successful proof: 56
+
+Analyzed 5 units
+in unit audit_log, 2 subprograms and packages out of 2 analyzed
+  Audit_Log at audit_log.ads:4 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit_Log.Record_Decision at audit_log.ads:23 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+in unit main, 0 subprograms and packages out of 0 analyzed
+in unit monitor_policy, 4 subprograms and packages out of 4 analyzed
+  Monitor_Policy at monitor_policy.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Monitor_Policy.Decide at monitor_policy.ads:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Monitor_Policy.Is_Allowed_By_Policy at monitor_policy.ads:30 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Monitor_Policy.Role_Allows at monitor_policy.ads:22 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit rate_limiter, 2 subprograms and packages out of 2 analyzed
+  Rate_Limiter at rate_limiter.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Rate_Limiter.Check_And_Update at rate_limiter.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+in unit stack_spark, 6 subprograms and packages out of 6 analyzed
+  Stack_SPARK at stack_spark.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Stack_SPARK.All_Printable at stack_spark.ads:25 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Stack_SPARK.Bof at stack_spark.ads:31 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (18 checks)
+  Stack_SPARK.Is_Acceptable at stack_spark.ads:28 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Stack_SPARK.Is_Printable at stack_spark.ads:22 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Stack_SPARK.Printablepredicate at stack_spark.ads:12 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)

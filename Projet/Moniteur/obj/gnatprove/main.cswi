@@ -1,0 +1,8 @@
+20261206054212
+-c
+-x
+ada
+-gnatA
+-gnatec=/home/seed/Desktop/Projet/Moniteur/restrictions.adc
+-gnatc
+-gnates=/home/seed/Desktop/Projet/Moniteur/obj/gnatprove/cf7f7671.tmp

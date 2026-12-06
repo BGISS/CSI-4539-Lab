@@ -1,0 +1,50 @@
+[
+{
+  "name": "Main.Buffer",
+  "location": "main.adb:10:4",
+  "Size": 2080,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Accepted",
+  "location": "main.adb:11:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Log",
+  "location": "main.adb:13:4",
+  "Size": 4192,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Limiter",
+  "location": "main.adb:14:4",
+  "Size": 1024,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Allowed_Rate",
+  "location": "main.adb:16:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Try.Req",
+  "location": "main.adb:19:7",
+  "Size": 16,
+  "Alignment": 2
+}
+,
+{
+  "name": "Main.Try.V",
+  "location": "main.adb:20:7",
+  "Size": 8,
+  "Alignment": 1
+}
+]

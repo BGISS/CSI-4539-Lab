@@ -1,0 +1,45 @@
+V "GNAT Lib v9"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV SPARK_05
+
+U audit_log%b		audit_log.adb		91ec8d38 NE OO PK
+Z interfaces%s		interfac.ads		interfac.ali
+
+U audit_log%s		audit_log.ads		5558a2a4 EE NE OO PK
+W monitor_policy%s	monitor_policy.adb	monitor_policy.ali
+
+D audit_log.ads		20261206050737 5923513d audit_log%s
+D audit_log.adb		20261206050853 c8cfdc05 audit_log%b
+D interfac.ads		20210601075304 5ab55268 interfaces%s
+D monitor_policy.ads	20261206050632 0c7bf399 monitor_policy%s
+D system.ads		20210601075304 4635ec04 system%s
+X 1 audit_log.ads
+4K9*Audit_Log 36l5 36e14 2|2b14 21l5 21t14
+6N4*Capacity 7r44 19r39 32r30 2|12r22 18r34
+7I12*Log_Index{natural} 14r29 18r20
+9R9*Entry_Kind 12e14 14r43
+10e7*Cmd{4|12E9} 34m37 2|10m31
+11e7*Verdict{4|14E9} 34m49 2|10m43
+14A9*Log_Array(9R9)<integer> 17r20
+16R9*Log_State 21e14 24r22 2|5r20
+17a7*Data{14A9} 34r14 2|10m11
+18i7*Head{7I12} 34r24 2|10r21 18m11 18r27 18r63
+19i7*Count{integer} 32r18 2|12r14 15m14 15r27
+20b7*Overflowed{boolean} 32r48 2|13m14
+23U14*Record_Decision 24=7 25>7 26>7 2|4b14 19l8 19t23
+24r7 Log{16R9} 32r14 32r44 34r10 34r20 2|5b7 10m7 10r17 12r10 13m10 15m10
+. 15r23 18m7 18r23 18r59
+25e7 Cmd{4|12E9} 34r44 2|6b7 10r38
+26e7 V{4|14E9} 34r60 2|7b7 10r54
+X 4 monitor_policy.ads
+3K9*Monitor_Policy 1|2w6 2r26 4|41e19
+12E9*Command_Kind 1|10r18 25r22 2|6r20 4|12e80
+14E9*Decision 1|11r18 26r22 2|7r20 4|14e34
+

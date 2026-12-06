@@ -1,0 +1,31 @@
+{
+  "spark": {
+  },
+  "skip_flow_proof": [
+  ],
+  "skip_proof": [
+  ],
+  "progress": "PROGRESS_PROOF",
+  "stop_reason": "STOP_REASON_NONE",
+  "flow": [
+  ],
+  "pragma_assume": [
+  ],
+  "proof": [
+  ],
+  "assumptions": [
+  ],
+  "timings": {
+    "global": {
+      "init_why_sections": 1.66529994457960E-02,
+      "globals (advanced)": 9.94179993867874E-02,
+      "flow analysis": 4.14100009948015E-03,
+      "marking": 1.10419997945428E-02,
+      "translation of standard": 8.35739970207214E-02,
+      "properties (advanced)": 3.64800007082522E-03,
+      "globals (basic)": 7.81280025839806E-02
+    }
+  },
+  "entities": {
+  }
+}

@@ -1,0 +1,58 @@
+V "GNAT Lib v14"
+A -gnatA
+A -gnatR2js
+A -gnatws
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RR NO_ALLOCATORS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U stack_spark%b		stack_spark.adb		531da107 NE OO PK
+
+U stack_spark%s		stack_spark.ads		416d2ad1 EE NE OO PK
+
+D stack_spark.ads	20261206050136 416d2ad1 stack_spark%s
+D stack_spark.adb	20261206050221 12708bd6 stack_spark%b
+D system.ads		20240507065137 14286b0f system%s
+D /home/seed/Desktop/Projet/Moniteur/restrictions.adc  20261206052148 00000000
+G a e
+G c Z s s [is_printable stack_spark 22 13 none]
+G c Z s s [all_printable stack_spark 25 13 none]
+G c Z s s [is_acceptable stack_spark 28 13 none]
+G c Z s b [bof stack_spark 31 14 none]
+G c Z s s [Tbuffer_arrayBIP stack_spark 15 4 none]
+G c Z s s [safe_bufferIP stack_spark 17 9 none]
+X 1 stack_spark.ads
+3K9*Stack_SPARK 47l5 47e16 2|2b14 30l5 30t16
+7N4*Buffer_Size 9r44 10r44 29r19 2|14r17
+9I12*Length_T{natural} 18r16
+10I12*Index_T{positive} 15r32
+12E12*Printable{character} 23r12
+15A9*Buffer_Array(character)<integer> 19r16
+17R9*Safe_Buffer 20e14 33r25 2|6r25
+18i7*Length{9I12} 42r18 2|11m20 15m17 20r43
+19a7*Data{15A9} 45r21 2|11m33 18m20 23r25
+22V13*Is_Printable{boolean} 22>27 26s31
+22e27 C{character} 23r7
+25V13*All_Printable{boolean} 25>28 29s40 2|14s38
+25a28 S{string} 26r20 26r45
+26i15 K{integer} 26r48
+28V13*Is_Acceptable{boolean} 28>28 39s19
+28a28 S{string} 29r7 29r55
+31U14*Bof 32>7 33<7 34<7 2|4b14 28l8 28t11
+32a7 Input{string} 37r28 37r47 39r34 42r27 44r30 45r32 45r39 2|5b7 9r33 14r53
+. 18r32 18r39 23r36 23r43
+33r7 Buffer{17R9} 37r18 42r11 45r14 2|6b7 11m7 15m10 18m13 20r36 23r18
+34b7 Accepted{boolean} 37r35 39r8 41r12 2|7b7 12m7 26m10
+44i20 K{integer} 45r27 45r54
+X 2 stack_spark.adb
+9i7 Len{natural} 14r10 15r27 17r24 20r52
+17i14 K{integer} 18r26 18r54 22r34
+22i24 J{integer} 23r31 23r58
+

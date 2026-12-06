@@ -1,0 +1,72 @@
+[
+{
+  "name": "Audit_Log.Log_Index",
+  "location": "audit_log.ads:7:12",
+  "Object_Size": 32,
+  "Value_Size": 8,
+  "Alignment": 4
+}
+,
+{
+  "name": "Audit_Log.Entry_Kind",
+  "location": "audit_log.ads:9:9",
+  "Size": 16,
+  "Alignment": 1,
+  "record": [
+    {
+      "name": "Cmd",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Verdict",
+      "Position": 1,
+      "First_Bit": 0,
+      "Size": 8
+    }
+  ]
+}
+,
+{
+  "name": "Audit_Log.Log_Array",
+  "location": "audit_log.ads:14:9",
+  "Size": 4096,
+  "Alignment": 1,
+  "Component_Size": 16
+}
+,
+{
+  "name": "Audit_Log.Log_State",
+  "location": "audit_log.ads:16:9",
+  "Object_Size": 4192,
+  "Value_Size": 4168,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Data",
+      "Position":   0,
+      "First_Bit": 0,
+      "Size": 4096
+    },
+    {
+      "name": "Head",
+      "Position": 512,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Count",
+      "Position": 516,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Overflowed",
+      "Position": 520,
+      "First_Bit": 0,
+      "Size": 8
+    }
+  ]
+}
+]

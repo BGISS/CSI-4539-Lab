@@ -1,0 +1,4 @@
+audit_log.adb:15:33: info: range check proved
+audit_log.adb:18:68: info: range check proved
+audit_log.ads:28:08: info: data dependencies proved
+audit_log.ads:32:10: info: postcondition proved

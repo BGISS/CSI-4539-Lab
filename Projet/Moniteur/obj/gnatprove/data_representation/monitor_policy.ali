@@ -1,0 +1,54 @@
+V "GNAT Lib v14"
+A -gnatA
+A -gnatR2js
+A -gnatws
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RR NO_ALLOCATORS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U monitor_policy%b	monitor_policy.adb	aeacc95e NE OO PK
+
+U monitor_policy%s	monitor_policy.ads	0c7bf399 EE NE OO PK
+
+D monitor_policy.ads	20261206050632 0c7bf399 monitor_policy%s
+D monitor_policy.adb	20261206050659 a2d73ac7 monitor_policy%b
+D system.ads		20240507065137 14286b0f system%s
+D /home/seed/Desktop/Projet/Moniteur/restrictions.adc  20261206052148 00000000
+G a e
+G c Z s s [role_allows monitor_policy 22 13 none]
+G c Z s s [is_allowed_by_policy monitor_policy 30 13 none]
+G c Z s b [decide monitor_policy 33 13 none]
+G c Z s s [requestIP monitor_policy 16 9 none]
+X 1 monitor_policy.ads
+3K9*Monitor_Policy 41l5 41e19 2|2b14 13l5 13t19
+6E9*Role 6e41 17r21 22r30
+6n18*Admin{6E9} 26r14
+6n25*Operator{6E9} 25r14
+6n35*Guest{6E9} 24r14
+12E9*Command_Kind 12e80 18r21 22r42
+12n26*View_Status{12E9} 24r32 25r33 26r33
+12n39*List_Logs{12E9} 25r47 26r47
+12n50*Set_Config{12E9} 26r59
+12n62*Shutdown{12E9} 26r72
+12n72*Unknown{12E9} 31r16
+14E9*Decision 14e34 33r41 2|4r41
+14n22*Allow{14E9} 39r30 2|7r17
+14n29*Deny{14E9} 37r64 2|9r17
+16R9*Request 19e14 30r39 33r25 2|4r25
+17e7*Client_Role{6E9} 31r48
+18e7*Cmd{12E9} 31r9 31r63
+22V13*Role_Allows{boolean} 22>26 22>36 31s33
+22e26 R{6E9} 23r12
+22e36 Cmd{12E9} 24r26 25r26 26r26
+30V13*Is_Allowed_By_Policy{boolean} 30>35 37s18 39s41 2|6s10
+30r35 R{16R9} 31r7 31r46 31r61
+33V13*Decide{14E9} 33>21 37r48 39r14 2|4b13 11l8 11t14
+33r21 R{16R9} 37r40 39r63 2|4b21 6r32
+

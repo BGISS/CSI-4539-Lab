@@ -1,0 +1,9 @@
+              
+-c
+-x
+ada
+-gnatA
+-gnatec=/home/seed/Desktop/Projet/Moniteur/restrictions.adc
+-S
+-gnatR2js
+-gnatws

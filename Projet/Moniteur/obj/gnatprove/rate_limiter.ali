@@ -1,0 +1,48 @@
+V "GNAT Lib v14"
+A -x
+A ada
+A -gnatA
+A -gnatc
+P GP
+
+RN
+RR NO_ALLOCATORS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U rate_limiter%b	rate_limiter.adb	669ce82a OO PK
+
+U rate_limiter%s	rate_limiter.ads	9f1f3b95 OO PK
+
+D rate_limiter.ads	20261206053313 9f1f3b95 rate_limiter%s
+D rate_limiter.adb	20261206053416 f983d3bf rate_limiter%b
+D system.ads		20240507065137 14286b0f system%s
+D /home/seed/Desktop/Projet/Moniteur/restrictions.adc  20261206052148 00000000
+G a Z
+X 1 rate_limiter.ads
+3K9*Rate_Limiter 30l5 30e17 2|2b14 26l5 26t17
+5N4*Max_Clients 8r45
+6N4*Max_Per_Sec 12r42 28r51 2|19r31 23r40
+8I12*Client_Id{positive} 19r33 23r24 2|6r24
+12I12*Count_T{natural} 16r21
+14R9*Client_State 17e14 19r47
+15i7*Window_Tick{natural} 2|11r23 12m23
+16i7*Count{12I12} 28r42 2|13m23 19r23 20m23 20r45 23r31
+19A9*Limiter_Array(14R9)<integer> 22r24 2|5r24
+21U14*Check_And_Update 22=7 23>7 24>7 25<7 2|4b14 24l8 24t24
+22a7 Limiter{19A9} 28r29 2|5b7 11r10 12m10 13m10 19r10 20m10 20r32 23r18
+23i7 Id{8I12} 28r38 2|6b7 11r19 12r19 13r19 19r19 20r19 20r41 23r27
+24i7 Tick{natural} 2|7b7 11r38 12r38
+25b7 Allowed{boolean} 28r18 2|8b7 23m7
+
+QQ SPARKVERSION 0.0w
+GG EK_DIRECT_CALLS rate_limiter__check_and_update 0
+GG EK_PROOF_DEPENDENCIES rate_limiter__check_and_update 0
+GG EK_GLOBALS rate_limiter__check_and_update local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 rate_limiter proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE FALSE FALSE TRUE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_DIRECT_CALLS rate_limiter 0
+GG EK_PROOF_DEPENDENCIES rate_limiter 0
+GG EK_GLOBALS rate_limiter local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0 LOCKS 0
+GG EK_FLOW_SCOPE rate_limiter__check_and_update FALSE FALSE FALSE FALSE TRUE rate_limiter VISIBLE_PART
+GG EK_FLOW_SCOPE rate_limiter TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_END_MARKER

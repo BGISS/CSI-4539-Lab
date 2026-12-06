@@ -1,0 +1,39 @@
+V "GNAT Lib v9"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RR NO_ALLOCATORS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV SPARK_05
+
+U rate_limiter%b	rate_limiter.adb	669ce82a NE OO PK
+Z interfaces%s		interfac.ads		interfac.ali
+
+U rate_limiter%s	rate_limiter.ads	9f1f3b95 EE NE OO PK
+
+D interfac.ads		20210601075304 5ab55268 interfaces%s
+D rate_limiter.ads	20261206053313 9f1f3b95 rate_limiter%s
+D rate_limiter.adb	20261206053416 f983d3bf rate_limiter%b
+D system.ads		20210601075304 4635ec04 system%s
+D /home/seed/Desktop/Projet/Moniteur/restrictions.adc  20261206052148 00000000
+X 2 rate_limiter.ads
+3K9*Rate_Limiter 30l5 30e17 3|2b14 26l5 26t17
+5N4*Max_Clients 8r45
+6N4*Max_Per_Sec 12r42 28r51 3|19r31 23r40
+8I12*Client_Id{positive} 19r33 23r24 3|6r24
+12I12*Count_T{natural} 16r21
+14R9*Client_State 17e14 19r47
+15i7*Window_Tick{natural} 3|11r23 12m23
+16i7*Count{12I12} 28r42 3|13m23 19r23 20m23 20r45 23r31
+19A9*Limiter_Array(14R9)<integer> 22r24 3|5r24
+21U14*Check_And_Update 22=7 23>7 24>7 25<7 3|4b14 24l8 24t24
+22a7 Limiter{19A9} 28r29 3|5b7 11r10 12m10 13m10 19r10 20m10 20r32 23r18
+23i7 Id{8I12} 28r38 3|6b7 11r19 12r19 13r19 19r19 20r19 20r41 23r27
+24i7 Tick{natural} 3|7b7 11r38 12r38
+25b7 Allowed{boolean} 28r18 3|8b7 23m7
+

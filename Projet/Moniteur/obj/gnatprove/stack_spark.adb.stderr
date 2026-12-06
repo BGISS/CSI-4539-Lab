@@ -1,0 +1,26 @@
+stack_spark.adb:9:38: info: range check proved
+stack_spark.adb:15:27: info: range check proved
+stack_spark.adb:18:26: info: index check proved
+stack_spark.adb:18:51: info: overflow check proved
+stack_spark.adb:18:51: info: index check proved
+stack_spark.adb:20:36: info: loop invariant initialization proved
+stack_spark.adb:20:36: info: loop invariant preservation proved
+stack_spark.adb:22:16: info: loop invariant initialization proved
+stack_spark.adb:22:16: info: loop invariant preservation proved
+stack_spark.adb:23:31: info: index check proved
+stack_spark.adb:23:55: info: overflow check proved
+stack_spark.adb:23:55: info: index check proved
+stack_spark.ads:22:13: info: implicit aspect Always_Terminates on "Is_Printable" has been proved, subprogram will terminate
+stack_spark.ads:25:13: info: implicit aspect Always_Terminates on "All_Printable" has been proved, subprogram will terminate
+stack_spark.ads:26:48: info: index check proved
+stack_spark.ads:28:13: info: implicit aspect Always_Terminates on "Is_Acceptable" has been proved, subprogram will terminate
+stack_spark.ads:33:07: info: initialization of "Buffer" proved
+stack_spark.ads:34:07: info: initialization of "Accepted" proved
+stack_spark.ads:36:06: info: data dependencies proved
+stack_spark.ads:37:06: info: flow dependencies proved
+stack_spark.ads:39:08: info: postcondition proved
+stack_spark.ads:42:32: info: range check proved
+stack_spark.ads:44:35: info: range check proved
+stack_spark.ads:45:27: info: index check proved
+stack_spark.ads:45:51: info: overflow check proved
+stack_spark.ads:45:51: info: index check proved
