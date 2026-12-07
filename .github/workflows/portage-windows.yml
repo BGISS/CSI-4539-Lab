@@ -81,14 +81,14 @@ jobs:
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
           alr exec -- gcc -O2 -Wall \
-            -o "$HARNESS_SUBDIR/harness" \
+            -o "$HARNESS_SUBDIR/harness.exe" \
             "$HARNESS_SUBDIR/harness.c" "$HARNESS_SUBDIR/monitor.c"
 
       - name: Exécuter le banc d'essai (C)
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
           cd "$HARNESS_SUBDIR"
-          if [ -x ./harness ]; then ./harness; else ./harness.exe; fi
+          ./harness.exe
 
       - name: Exécuter le banc d'essai (Python + comparaison C)
         working-directory: ${{ env.MONITOR_DIR }}
