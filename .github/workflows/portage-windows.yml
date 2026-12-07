@@ -53,7 +53,9 @@ jobs:
       - name: Exécuter le moniteur
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
-          EXE=$(find . -maxdepth 2 -type f \( -name main -o -name main.exe \) | head -n1)
+          # Sur Windows l'exécutable est main.exe ; on le privilégie.
+          EXE=$(find . -maxdepth 3 -type f -name 'main.exe' | head -n1)
+          [ -z "$EXE" ] && EXE=$(find . -maxdepth 3 -type f -name 'main' | head -n1)
           echo "Exécutable Ada : $EXE"
           "$EXE"
 
