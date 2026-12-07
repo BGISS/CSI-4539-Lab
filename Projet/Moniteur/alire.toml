@@ -2,6 +2,9 @@ name = "monitor"
 version = "0.1.0"
 description = "Moniteur de politique SPARK/Ada (projet CEG4799/CSI4539)"
 # Enveloppe Alire minimale autour du projet GPR existant : elle permet à
-# « alr exec » d'activer l'environnement GNAT (gnat, gprbuild, gcc) sur
-# Windows comme sur Linux, sans dépendre du PATH du runner.
+# « alr exec » d'activer l'environnement GNAT (gnat, gprbuild, gcc) et de
+# fournir GNATprove avec ses prouveurs, sur Windows comme sur Linux.
 project-files = ["monitor.gpr"]
+
+[[depends-on]]
+gnatprove = "*"

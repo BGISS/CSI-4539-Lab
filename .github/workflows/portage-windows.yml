@@ -36,13 +36,11 @@ jobs:
         with:
           toolchain: gnat_native gprbuild
 
-      # GNATprove (SPARK) via Alire — récupéré puis ajouté au PATH.
-      - name: Installer GNATprove
-        run: |
-          alr -n get gnatprove
-          GP_BIN="$(find "$PWD" -maxdepth 3 -type d -path '*gnatprove*bin' | head -n1)"
-          echo "GNATprove bin : $GP_BIN"
-          echo "$GP_BIN" >> "$GITHUB_PATH"
+      # Résout et télécharge les dépendances du manifeste (dont GNATprove et
+      # ses prouveurs) et compile le moniteur via monitor.gpr.
+      - name: Compiler le moniteur (alr build)
+        working-directory: ${{ env.MONITOR_DIR }}
+        run: alr -n build
 
       - name: Versions des outils
         working-directory: ${{ env.MONITOR_DIR }}
@@ -51,11 +49,6 @@ jobs:
           alr exec -- gprbuild --version
           alr exec -- gcc --version
           alr exec -- gnatprove --version
-
-      # ---------- Volet Ada : compilation ----------
-      - name: Compiler le moniteur (gprbuild)
-        working-directory: ${{ env.MONITOR_DIR }}
-        run: alr exec -- gprbuild -P monitor.gpr
 
       - name: Exécuter le moniteur
         working-directory: ${{ env.MONITOR_DIR }}
