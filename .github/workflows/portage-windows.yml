@@ -1,49 +1,43 @@
 name: Portage Windows + Linux (M8 / T10)
 
-# But : compiler, PROUVER et exécuter le moniteur et son banc d'essai
-# sous Windows/GNAT et sous Linux/GNAT, et produire les sorties + temps de
-# preuve exigés par M8 et l'essai T10.
+# Compile, PROUVE (flow + prove niveau 2) et exécute le moniteur et son
+# banc d'essai sous Windows/GNAT et sous Linux/GNAT.
 #
-# Déclencheurs :
-#   - workflow_dispatch : bouton « Run workflow » (pratique en démo)
-#   - push sur main     : rejoué à chaque poussée
+# Tout passe par « alr exec » : l'environnement Alire (GNAT, gprbuild, gcc)
+# est activé explicitement, sans dépendre du PATH du runner.
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   portage:
     name: ${{ matrix.os }}
     strategy:
-      fail-fast: false              # on veut TOUJOURS les deux OS
+      fail-fast: false
       matrix:
-        os: [ ubuntu-latest, windows-latest ]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
 
     defaults:
       run:
-        shell: bash                 # bash partout (Git Bash sur windows-latest)
+        shell: bash
 
     env:
-      # >>> AJUSTER CES DEUX CHEMINS AU DÉPÔT <<<
-      MONITOR_DIR: Projet/Moniteur        # dossier contenant monitor.gpr
-      HARNESS_DIR: Projet/Moniteur/m7     # banc d'essai M7 (harness.c + corpus/)
+      MONITOR_DIR: Projet/Moniteur # contient monitor.gpr + alire.toml
+      HARNESS_SUBDIR: m7 # relatif à MONITOR_DIR
 
     steps:
       - name: Cloner le dépôt
         uses: actions/checkout@v4
 
-      # Chaîne GNAT FSF + gprbuild via Alire (fournit aussi gcc).
-      - name: Installer GNAT + gprbuild (Alire)
+      - name: Installer Alire + sélectionner la chaîne GNAT
         uses: alire-project/setup-alire@v2
         with:
           toolchain: gnat_native gprbuild
 
-      # GNATprove (SPARK) via Alire — EXIGÉ par M8/T10 sur les deux OS.
-      # 'alr get' récupère un gnatprove précompilé (avec ses prouveurs) dans
-      # un sous-dossier ; on ajoute son bin au PATH des étapes suivantes.
-      - name: Installer GNATprove (Alire)
+      # GNATprove (SPARK) via Alire — récupéré puis ajouté au PATH.
+      - name: Installer GNATprove
         run: |
           alr -n get gnatprove
           GP_BIN="$(find "$PWD" -maxdepth 3 -type d -path '*gnatprove*bin' | head -n1)"
@@ -51,16 +45,17 @@ jobs:
           echo "$GP_BIN" >> "$GITHUB_PATH"
 
       - name: Versions des outils
+        working-directory: ${{ env.MONITOR_DIR }}
         run: |
-          gnat --version || true
-          gprbuild --version
-          gcc --version
-          gnatprove --version
+          alr exec -- gnat --version || true
+          alr exec -- gprbuild --version
+          alr exec -- gcc --version
+          alr exec -- gnatprove --version
 
       # ---------- Volet Ada : compilation ----------
       - name: Compiler le moniteur (gprbuild)
         working-directory: ${{ env.MONITOR_DIR }}
-        run: gprbuild -P monitor.gpr
+        run: alr exec -- gprbuild -P monitor.gpr
 
       - name: Exécuter le moniteur
         working-directory: ${{ env.MONITOR_DIR }}
@@ -69,31 +64,31 @@ jobs:
           echo "Exécutable Ada : $EXE"
           "$EXE"
 
-      # ---------- Volet Ada : PREUVE (mode flow puis prove niveau 2) ----------
+      # ---------- Volet Ada : PREUVE (flow puis prove niveau 2) ----------
       - name: GNATprove — mode flow
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
-          echo "::group::flow"
           t0=$SECONDS
-          gnatprove -P monitor.gpr --mode=flow -j0
+          alr exec -- gnatprove -P monitor.gpr --mode=flow -j0
           echo "Temps flow (${{ matrix.os }}) : $((SECONDS - t0)) s"
-          echo "::endgroup::"
 
       - name: GNATprove — mode prove niveau 2 (100% des VC)
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
-          echo "::group::prove --level=2"
           t0=$SECONDS
-          gnatprove -P monitor.gpr --mode=prove --level=2 -j0 --report=statistics
+          alr exec -- gnatprove -P monitor.gpr --mode=prove --level=2 -j0 --report=statistics
           echo "Temps prove L2 (${{ matrix.os }}) : $((SECONDS - t0)) s"
-          echo "::endgroup::"
 
       # ---------- Volet C : banc d'essai M7 ----------
       - name: Compiler le banc d'essai (gcc)
-        working-directory: ${{ env.HARNESS_DIR }}
-        run: gcc -O2 -Wall -o harness harness.c monitor.c
+        working-directory: ${{ env.MONITOR_DIR }}
+        run: |
+          alr exec -- gcc -O2 -Wall \
+            -o "$HARNESS_SUBDIR/harness" \
+            "$HARNESS_SUBDIR/harness.c" "$HARNESS_SUBDIR/monitor.c"
 
       - name: Exécuter le banc d'essai
-        working-directory: ${{ env.HARNESS_DIR }}
+        working-directory: ${{ env.MONITOR_DIR }}
         run: |
+          cd "$HARNESS_SUBDIR"
           if [ -x ./harness ]; then ./harness; else ./harness.exe; fi
