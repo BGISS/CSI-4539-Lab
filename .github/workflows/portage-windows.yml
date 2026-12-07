@@ -16,7 +16,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Volet Windows du portage (M8/T10). Le volet Linux/GNAT est produit
+        # sur la VM SEED de l'équipe (environnement de référence du cours).
+        os: [windows-latest]
     runs-on: ${{ matrix.os }}
 
     defaults:
@@ -82,8 +84,14 @@ jobs:
             -o "$HARNESS_SUBDIR/harness" \
             "$HARNESS_SUBDIR/harness.c" "$HARNESS_SUBDIR/monitor.c"
 
-      - name: Exécuter le banc d'essai
+      - name: Exécuter le banc d'essai (C)
         working-directory: ${{ env.MONITOR_DIR }}
         run: |
           cd "$HARNESS_SUBDIR"
           if [ -x ./harness ]; then ./harness; else ./harness.exe; fi
+
+      - name: Exécuter le banc d'essai (Python + comparaison C)
+        working-directory: ${{ env.MONITOR_DIR }}
+        run: |
+          cd "$HARNESS_SUBDIR"
+          python harness.py

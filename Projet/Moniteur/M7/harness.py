@@ -111,7 +111,7 @@ def main():
     # ---- Comparaison C <-> Python ----
     print("=== 4. Comparaison avec le harnais C ===")
     c_ok = None
-    exe = "./harness" if os.path.exists("./harness") else None
+    exe = next((p for p in ("./harness", "./harness.exe") if os.path.exists(p)), None)
     if exe:
         c_ok = subprocess.run([exe, cdir], stdout=subprocess.DEVNULL).returncode == 0
         print(f"  harnais C : {'conforme' if c_ok else 'ECHEC'} ; concordance : "
