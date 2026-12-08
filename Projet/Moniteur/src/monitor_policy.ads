@@ -2,13 +2,11 @@ pragma SPARK_Mode (On);
 
 package Monitor_Policy is
 
-   --  Roles connus (INVENTE — a adapter selon vos besoins)
+   --  Roles
    type Role is (Admin, Operator, Guest);
 
-   --  Commandes reconnues par le moniteur (INVENTE)
-   --  Unknown represente toute entree qui ne correspond a aucune commande
-   --  de la liste blanche : c'est la traduction de "absente de la liste
-   --  blanche" pour une commande non reconnue du tout.
+   --  Commandes reconnues par le moniteur 
+   --  Unknown rejeté
    type Command_Kind is (View_Status, List_Logs, Set_Config, Shutdown, Unknown);
 
    type Decision is (Allow, Deny);
@@ -18,7 +16,7 @@ package Monitor_Policy is
       Cmd         : Command_Kind;
    end record;
 
-   --  Mappage role -> commandes autorisees (INVENTE, table fixe)
+   --  Mappage role -> commandes autorisees
    function Role_Allows (R : Role; Cmd : Command_Kind) return Boolean is
      (case R is
         when Guest    => Cmd = View_Status,
